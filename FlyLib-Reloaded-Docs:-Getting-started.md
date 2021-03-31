@@ -63,7 +63,7 @@ dependencies {
 
 Add this in your JavaPlugin (in the entry point of your plugin).
 ```kotlin
-class TestServer : JavaPlugin() {
+class TestPlugin: JavaPlugin() {
     val flyLib = injectFlyLib()
 }
 ```
