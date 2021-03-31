@@ -62,3 +62,9 @@ dependencies {
 </details>
 
 To use FlyLib in your plugin, put the following in your JavaPlugin (in the entry point of your plugin).
+```kotlin
+class TestServer : JavaPlugin() {
+    val flyLib = injectFlyLib()
+}
+```
+This is all you need to do to activate it.
