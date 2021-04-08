@@ -72,4 +72,6 @@ This is all you need to do to activate it.
   
 **Next:**  
 - **[Commands](https://github.com/TeamKun/FlyLib-Reloaded/wiki/FlyLib-Reloaded-Docs:-Commands)**  
-- **[Menu](https://github.com/TeamKun/FlyLib-Reloaded/wiki/FlyLib-Reloaded-Docs:-Menu)**
+- **[Menu](https://github.com/TeamKun/FlyLib-Reloaded/wiki/FlyLib-Reloaded-Docs:-Menu)**  
+  
+**Back: [Welcome](https://github.com/TeamKun/FlyLib-Reloaded/wiki/FlyLib-Reloaded-Docs:-Welcome)**
