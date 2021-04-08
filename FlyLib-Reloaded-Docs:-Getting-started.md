@@ -1,6 +1,7 @@
 # Getting started
 In order to use FlyLib Reloaded, you need to add the following to your dependencies.
 
+[![](https://jitpack.io/v/TeamKun/FlyLib-Reloaded.svg)](https://jitpack.io/#TeamKun/FlyLib-Reloaded)  
 
 <details>
 <summary>Gradle Kotlin DSL</summary>
