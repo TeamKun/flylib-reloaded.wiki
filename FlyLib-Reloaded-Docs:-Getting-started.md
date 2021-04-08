@@ -1,7 +1,7 @@
 # Getting started
 In order to use FlyLib Reloaded, you need to add the following to your dependencies.
 
-[![](https://jitpack.io/v/TeamKun/FlyLib-Reloaded.svg)](https://jitpack.io/#TeamKun/FlyLib-Reloaded)  
+[![](https://jitpack.io/v/TeamKun/flylib-reloaded.svg)](https://jitpack.io/#TeamKun/flylib-reloaded)  
 
 <details>
 <summary>Gradle Kotlin DSL</summary>
@@ -14,7 +14,7 @@ repositories {
 ```
 ```gradle
 dependencies {
-    implementation("com.github.TeamKun:FlyLib-Reloaded:<VERSION>")
+    implementation("com.github.TeamKun:flylib-reloaded:<VERSION>")
 }
 
 ```
@@ -32,7 +32,7 @@ repositories {
 ```
 ```gradle
 dependencies {
-    implementation "com.github.TeamKun:FlyLib-Reloaded:<VERSION>"
+    implementation "com.github.TeamKun:flylib-reloaded:<VERSION>"
 }
 
 ```
@@ -54,7 +54,7 @@ dependencies {
 ```maven
 <dependency>
     <groupId>com.github.TeamKun</groupId>
-    <artifactId>FlyLib-Reloaded</artifactId>
+    <artifactId>flylib-reloaded</artifactId>
     <version>VERSION</version>
 </dependency>
 
@@ -71,7 +71,7 @@ class TestPlugin: JavaPlugin() {
 This is all you need to do to activate it.  
   
 **Next:**  
-- **[Commands](https://github.com/TeamKun/FlyLib-Reloaded/wiki/FlyLib-Reloaded-Docs:-Commands)**  
-- **[Menu](https://github.com/TeamKun/FlyLib-Reloaded/wiki/FlyLib-Reloaded-Docs:-Menu)**  
+- **[Commands](https://github.com/TeamKun/flylib-reloaded/wiki/FlyLib-Reloaded-Docs:-Commands)**  
+- **[Menu](https://github.com/TeamKun/flylib-reloaded/wiki/FlyLib-Reloaded-Docs:-Menu)**  
   
-**Back: [Welcome](https://github.com/TeamKun/FlyLib-Reloaded/wiki/FlyLib-Reloaded-Docs:-Welcome)**
+**Back: [Welcome](https://github.com/TeamKun/flylib-reloaded/wiki/FlyLib-Reloaded-Docs:-Welcome)**
