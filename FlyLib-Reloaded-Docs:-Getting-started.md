@@ -68,4 +68,7 @@ class TestPlugin: JavaPlugin() {
     val flyLib = injectFlyLib()
 }
 ```
-This is all you need to do to activate it.
+This is all you need to do to activate it.  
+  
+**Next:**  
+[Commands](https://github.com/TeamKun/FlyLib-Reloaded/wiki/FlyLib-Reloaded-Docs:-Commands)
