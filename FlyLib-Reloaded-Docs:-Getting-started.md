@@ -45,17 +45,17 @@ dependencies {
 
 ```maven
 <repositories>
-	<repository>
-		<id>jitpack.io</id>
-		<url>https://jitpack.io</url>
-	</repository>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
 </repositories>
 ```
 ```maven
 <dependency>
-	<groupId>com.github.TeamKun</groupId>
-	<artifactId>FlyLib-Reloaded</artifactId>
-	<version>VERSION</version>
+    <groupId>com.github.TeamKun</groupId>
+    <artifactId>FlyLib-Reloaded</artifactId>
+    <version>VERSION</version>
 </dependency>
 
 ```
